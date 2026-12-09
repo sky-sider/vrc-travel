@@ -1,12 +1,12 @@
 {
-  "name": "VR旅手帖（仮称）",
-  "short_name": "VR旅手帖",
+  "name": "ぶいたびコレクト",
+  "short_name": "ぶいたびコレクト",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#20292e",
-  "theme_color": "#20292e",
+  "background_color": "#FFF6E9",
+  "theme_color": "#FFF6E9",
   "lang": "ja",
   "icons": [
     {
