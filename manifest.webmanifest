@@ -1,7 +1,7 @@
 {
   "name": "ぶいたびコレクト",
   "short_name": "ぶいたびコレクト",
-  "id": "./",
+  "id": "./vtabi-collect-release",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

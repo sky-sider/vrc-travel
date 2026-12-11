@@ -1,9 +1,9 @@
 'use strict';
 // No forced activation or reload. Natural lifecycle waits until old controlled clients close.
-const BUILD='0f8b7279643ddb841f905b0eca05c7';
-const ASSETS={"icons/icon-192.png": "d7ef240f79be61d5c48567299c32f2b7b943c05b40db23af7c73859a35034375", "icons/icon-512.png": "b50fe8ebbc254669023e2179349076d6d638205189b4511fd8e9aeb302b69e2e", "index.html": "5569b002fb317223026a9b19a60028747de9061e8bf817eb8a26688bde053279", "manifest.webmanifest": "274f5f8b12316f65c61d03534b9ad044075fa9567137533df2dea3e4a344052c"};
+const BUILD='5114430b7d353d558995e6c0ce50';
+const ASSETS={"icons/icon-192.png": "d7ef240f79be61d5c48567299c32f2b7b943c05b40db23af7c73859a35034375", "icons/icon-512.png": "b50fe8ebbc254669023e2179349076d6d638205189b4511fd8e9aeb302b69e2e", "index.html": "a8947d935d760b18af6ccc7fd168552e32aa870479fbd3821f95e99212d89332", "manifest.webmanifest": "8bd129615ebe3a32508a085f508c502093f4fde67c9a4e9bcea841b878316d33"};
 const SCOPE=self.registration.scope;
-const PREFIX='vr-tabi-static-v1:'+encodeURIComponent(SCOPE)+':';
+const PREFIX='vtabi-collect-release-static-v1:'+encodeURIComponent(SCOPE)+':';
 const CACHE=PREFIX+BUILD;
 const URLS=new Map(Object.entries(ASSETS).map(([p,h])=>[new URL(p,SCOPE).href,h]));
 const INDEX=new URL('index.html',SCOPE).href;
